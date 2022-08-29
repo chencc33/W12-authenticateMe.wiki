@@ -1,6 +1,6 @@
 store = {
-   *session: {
-      *user: {}
+&emsp&emsp   session: {
+      user: {}
 },
    spots: {
        spotId: {
