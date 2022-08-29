@@ -1,11 +1,11 @@
-store = {
-&emsp&emsp   session: {
-      user: {}
-},
-   spots: {
-       spotId: {
-           id,
-           ownerId,
+store = {\
+  session: {\
+      user: {}\
+},\
+   spots: {\
+       spotId: {\
+           id,\
+           ownerId,\
            address,
            city,
            lat,
