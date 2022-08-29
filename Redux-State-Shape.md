@@ -1,9 +1,9 @@
 store = {
->    session: {
->>       user: {}
+   *session: {
+      *user: {}
 },
->    spots: {
->>       spotId: {
+   spots: {
+       spotId: {
            id,
            ownerId,
            address,
